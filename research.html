@@ -11,6 +11,41 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<style>
+			.group-redirect {
+				max-width: 42em;
+				margin: 0 auto;
+				padding: 2em 1em 3em;
+				text-align: center;
+			}
+
+			.group-redirect p {
+				font-size: 1.15em;
+				line-height: 1.7;
+				margin-bottom: 2em;
+			}
+
+			.group-logo-link {
+				display: block;
+				margin: 0 auto;
+				max-width: 22em;
+				padding: 1.5em;
+				background: rgba(255, 255, 255, 0.04);
+				border-radius: 0.5em;
+				transition: transform 0.2s ease, box-shadow 0.2s ease;
+			}
+
+			.group-logo-link:hover {
+				transform: translateY(-2px);
+				box-shadow: 0 0.75em 2em rgba(0, 0, 0, 0.15);
+			}
+
+			.group-logo-link img {
+				display: block;
+				width: 100%;
+				height: auto;
+			}
+		</style>
 	</head>
 	<body class="no-sidebar is-preload">
 		<div id="page-wrapper">
@@ -29,7 +64,7 @@
 					<nav id="nav" style="color: rgba(12, 12, 12, 0.85);">
 						<ul>
 								<li><a href="index.html">Home</a></li>
-								<li> <a href="about.html">About</a></li>
+								<li><a href="about.html">About</a></li>
 								<li><a href="research.html">Research</a></li>
 								<li><a href="publications.html">Publications</a></li>
 								<li><a href="#">CV</a>
@@ -43,231 +78,17 @@
 
 				</div>
 
-				</div>
-
 			<!-- Main -->
 				<div class="wrapper style1">
-
-						<article id="main" class="container special">
-
-							<p>
-
-    As the PI of the Computational Climate and Ocean Group at UC Davis, I target grand challenges with the aim of improving ocean and climate understanding and resilience. Solutions to the challenges humanity, and the world, face are inherently interdisciplinary, and so is my research. Blending cutting-edge computational and Earth science tools and knowledge, I combine theory, observations, and numerics to pioneer methods and create insight. </p>
-
-<p>While the research objectives go hand-in-hand, my work can be seen through both an 'Earth Science' and a 'Computational' lens. The deeply interdisciplinary approach I use guides us in innovating in both fields to reach the reseaarch objectives. Specifically, I focus on several research areas:</p>
-
-							
-
-							<h4>Computational: Injecting knowledge to guide innovation</h4>
-							<ul>
-							<li>Data mining: Pioneer methods fit for purpose to uncover fundamental insight</li>
-							<li>Sparse data inference: Leverage complicated and messy data</li>
-							<li>AI for science: UQ and XAI for utilizing machine learning as a universal function approximator</li>
-							
-							</ul>
-
-							
-
-							<h4>Earth Science: Objective advancement of our understanding of the Earth</h4>
-							<ul>
-							<li> Fundamental insight: Elucidate ocean and climate dynamics</li>
-							<li>Forecasting: Improve predictions on long range weather and climate/li>
-							<li>Resilience: Study impacts on physical and biogeochemical ocean and climate</li>
-							
-							</ul>
-			
-
-							<p>Open Source Software and its adoption by the oceanographic community is something I am
-								very invested in. I highlight some of the efforts below. See <a href="https://github.com/maikejulie">maikejulie</a> and <a href="https://github.com/CompClimate">compClimate</a> on GitHub for more.</p>
-
-							A selection of projects are listed below and selected student projects are on the group website.
-						<footer>
-							<a href="https://compclimate.github.io/ccog.github.io/projects/" class="button">Visit the group page</a>
-						</footer>
-					</article>
-
-				</div>
-
-				<div class="wrapper style3">
-					<section id="emergent-patterns" class="container special">
-						<div>
-							<h3>Advances in data mining for messy geospatial data</h3>
-
-							<p>Within the Earth sciences data is increasingly becoming unmanageably large, noisy and nonlinear. Most methods that are commonly in use employ highly restrictive assumptions regarding the underlying statistics of the data and may even offer misleading results. To enable and accelerate scientific discovery, I drew on tools from computer science, statistics and dynamical systems theory to develop the Native Emergent Manifold Interrogation (NEMI) method. Nemi is intended for wide use within the Earth sciences and applied to an oceanographic example here. Using domain specific theory, manifold representation of the data, clustering and sophisticated ensembling, NEMI is able to highlight particularly interesting areas within the data. In the paper, I stresses the underlying philosophy and appreciation of methods to facilitate understanding of data mining; a tool to gain new knowledge. Implications include:</p>
-							<ul>
-							<li>NEMI scales and performs well on very complex and nonlinear data</li>
-							<li>A generalisation of SAGE that is less parametric and generic in application</li>
-							<li>Allows domain specific input `native' to the research problem</li>
-							
-							</ul>
-							<p>Package available: <a href="https://github.com/maikejulie/NEMI">NEMI on GitHub via PyPi</a></p>
-							<p><li><b>Sonnewald, M.</b>, submitted, A hierarchical ensemble manifold methodology for new knowledge on spatial data: An application to ocean physics, JAMES</i></li>
-						</div>
-					</section>
-				</div>
-					
-				<div class="wrapper style3">
-					<section id="emergent-patterns" class="container special">
-						<div>
-							<h3>The Southern Ocean supergyre: a unifying dynamical framework for a region key to climate</h3>
-
-							<p>The Southern Ocean closes the global overturning circulation and is key to the regulation of carbon, heat, biological production, and sea level. However, the dynamics of the general circulation and upwelling pathways remain poorly understood. Here, a unifying framework is proposed invoking a semi-circumpolar `supergyre' south of the Antarctic circumpolar current: a massive series of  ‘leaking’ sub-gyres spanning the Weddell and Ross seas that are connected and maintained via rough topography that acts as scaffolding. The supergyre framework challenges the conventional view of having separate circulation structures in the Weddell and Ross seas and suggests that idealized models and zonally-averaged frameworks may be of limited utility for climate applications. Machine learning was used to reveal areas of coherent driving forces within a vorticity-based analysis. Predictions from the supergyre framework are supported by available observations and could aid observational and modelling efforts to study this climatologically key region undergoing rapid change. Implications include:</p>
-							<ul>
-							<li>Better understanding of circulation key to climate</li>
-							<li>Improvement of idealised and realistic models through understanding</li>
-							<li>Enhance collection of observations for monitoring</li>
-							
-							</ul>
-							<p>Collaborators: Krissy Reeve and Redouane Lguensat.</p>
-							<p><li><b>Sonnewald, M.</b>, Reeve, K.A. and Lguensat, R., in review, The Southern Ocean supergyre: a unifying dynamical framework identified by machine learning, Communications Earth an Environment. <a href="https://www.researchsquare.com/article/rs-2448588/v1">Available here.</a></i></li>
-						</div>
-					</section>
-				</div>
-
-				<div class="wrapper style3">
-					<section id="emergent-patterns" class="container special">				
-							<h3>eXplainable AI and UQ for oceanography and science</h3>
-
-							<p>The use of deep learning is becoming widespread, but verification of the source of network skill is still often lacking. I highlight two core aspects that are needed for safe/trustworthy applications of deep learning: 1) Quantification of uncertainty (UQ), and 2) Understanding of the source of skill. In this study, we show that a Bayesian Neural Network (BNN) can be applied to an oceanographic problem, with uncertainty quantified through entropy, and also implement two eXplainable AI (XAI) techniques. The two XAI methods look both inside the BNN, at the inner workings, and outside effectively assessing the latent space. Implications include:</p>
-							<ul>
-							<li>Method to verify NN has 'learned' fluid dynamics</li>
-							<li>BNN has key utility of uncertainty quantification</li>
-							<li>Intrinsic and external NN utility verification</li>
-							<li>Latent space regularization</li>
-							</ul>
-							<p>Collaborators: Mariana Clare (student), Redouane Lguensat, Julie Deshayes and V. Balaji</p>
-							<p><li>Clare, M, <b>Sonnewald, M.</b>, Lguensat, R.Julie Deshayes and V. Balaji <a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2022MS003162">Explainable Artificial Intelligence for Bayesian Neural Networks: Toward Trustworthy Predictions of Ocean Dynamics</a>, <i>2022, JAMES</i></li>						
-					</section>
-				</div>
-				<div class="wrapper style3">
-					<section id="emergent-patterns" class="container special">
-							<h3>Unlocking the impact of mesoscale turbulence on the subpolar North Atlantic</h3>
-							<p>The subpolar North Atlantic is important for global heat transport and a place where important dynamics are difficult to observe and to model. Building on the SAGE method, using also methods from topology and unsupervised machine learning, I am uncovering regions of coherent dynamics that can be used to infer mechanisms important for understanding the circulation. Interactions of currents with canyons and regions associated with export of water from the shelf into the deep are topics I am investigating. Implications include:</p>
-							<ul>
-							<li>Unique regimes are identified</li>
-							<li>SAGE is scaled to larger data volumes</li>
-							<li>The shelf and deep currents stand out</li>
-							<li>Canyons are of particular importance </li>
-							</ul>
-							<p>Collaborators: V. Balaji, Alistair Adcroft, Aparna Radhakrishnan and Mathieu Le Corre</p>
-					</section>	
-				</div>
-				<div class="wrapper style3">
-					<section id="emergent-patterns" class="container special">										
-							<h3>Inferring in depth dynamics from surface fields in CMIP (Climate models)</h3>
-
-							<p>Climate models are key to understanding and preparing for future change, but a revolution in analysis tools is necessary due to the scale and complexity of the ensembles. The `tracking global heating with ocean regimes' (THOR) method reveals changes in the in-depth drivers in climate model data. Needing only the depth, sea surface height and wind stress, THOR applies an explainable multilayer perceptron trained on data labeled by an interpretable unsupervised ML method. Applied to a climate model, THOR reveals areas for example of deepwater formation, upwelling and the approximate location key currents like the Gulf Stream. THOR could accelerate in-depth climate model analysis with concrete dynamical intercomparisons, helping lower uncertainties. Implications include:</p>
-							<ul>
-							<li>Unique in depth dynamical are identified</li>
-							<li>THOR is targeted at CMIP models using limited data</li>
-							<li>Regions key to heat transport can be monitired</li>
-							<li>Applicable across models</li>
-							</ul>
-							<p>Collaborators: Redouane Lguensat, Aparna Radhakrishnan, and Zouberou Sayibou</p>
-							<p><li><b>Sonnewald, M.</b>, and Lguensat, R. <a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021MS002496">Revealing the Impact of Global Heating on North Atlantic Circulation Using Transparent Machine Learning</a>, <i>2021, JAMES</i></li>
-							<li><b>Sonnewald, M.</b>, Lguensat, R., Radhakrishnan, A., and Sayibou Z. <a href="https://slideslive.com/38960275/revealing-the-impact-of-global-warming-on-climate-modes-using-transparent-machine-learning">Revealing the Impact of Climate Modes Using Transparent Machine Learning</a>, <i>2021, ICML</i></p></li>
-					</section>
-				</div>
-				<div class="wrapper style3">
-					<section id="emergent-patterns" class="container special">				
-							<h3>Unlocking the impact of mesoscale turbulence on the subpolar North Atlantic</h3>
-							<p>Important for the global heat transport, the subpolar North Atlantic is a place where important dynamics are difficult to observe and to model. Building on the SAGE method, using also methods from topology and unsupervised machine learning, I am uncovering regions of coherent dynamics that can be used to infer mechanisms important for understanding the circulation. Interactions of currents with canyons and regions associated with export of water from the shelf into the deep are topics I am investigating. Implications include:</p>
-							<ul>
-							<li>Unique regimes are identified</li>
-							<li>SAGE is scaled to larger data volumes</li>
-							<li>The shelf and deep currents stand out</li>
-							<li>Canyons are of particular importance </li>
-							</ul>
-							<p>Collaborators: V. Balaji, Alistair Adcroft, Aparna Radhakrishnan and Mathieu Le Corre</p>
-					</section>
-				</div>
-				<div class="wrapper style3">
-					<section id="emergent-patterns" class="container special">				
-							<h3>Decoding ecological complexity using the SAGE method</h3>
-							<p>Global ecology effects our climate and the ocean food chain. Defining glogal regions or
-								provinces help monitor its health, but is difficult due to the overwhelmingly complex
-								ecosystem data. I developed the SAGE (Systematic AGgregated Eco-province) method combining
-								statistical tools, unsupervised machine learning and graphs to determine global provinces
-								in the Darwin ecosystem model. SAGE delivers AEPs (Aggregated Eco-Provinces) for global
-								or regional use, and you can set the 'aggregation' level to fit your needs using the tool
-								<a href="https://github.com/maikejulie/plottingAEPs">here</a>. Implications include:</p>
-							<ul>
-							<li>Unique ecological provinces are identified</li>
-							<li>Similar species assemblages are found with very different biomass</li>
-							<li>Regions with similar biomass can have radically different ecology</li>
-							<li>Our framework is both global and nested, making it appropriate for regional and global studies </li>
-							</ul>
-							<p>Collaborators: Steph Dutkiewitz, Chris Hill, Gael Forget</p>
-							<li><p><b>Sonnewald, M.</b>, Dutkiewitz, S., Hill, C. and Forget, G. <a href="https://advances.sciencemag.org/content/6/22/eaay4740" target="_blank">Elucidating Ecological Complexity: Unsupervised Learning determines global marine eco-provinces</a>, <i>2020, Science Advances</i></p></li>
-					</section>
-				</div>
-				<div class="wrapper style3">
-					<section id="emergent-patterns" class="container special">				
-							<h3>Using machine learning to discover global dynamical regions</h3>
-							<p>Applying an unsupervised learning algorithm the the depth integrated ECCO data, the ocean partitioned itself neatly into globally coherent dynamical regimes in terms of the barotropic vorticity. This means that the way the terms of the barotropic vorticity equation are balanced fall into a subset of configurations. For the decedal ocean, this is remarkably robust. Implications include:</p>
-							<ul>
-							<li>Global coherency fitting with the state of the art interpretation</li>
-							<li>Tracing regions that can act as barriers for biology</li>
-							<li>Assessing parameterizations fro the Gulf Stream path or the Antarctic Circumpolar Circulation</li>
-							<li>Ideas of the coupling between the overturning and gyre circulation</li>
-							</ul>
-							<p>Collaborators: Carl Wunsch, Patrick Heimbach</p>
-							<p><li><b>Sonnewald, M.</b>, Wunsch, C. and Heimbach, P. <a href="https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018EA000519" target="_blank">Unsupervised Learning Reveals Geography of Global Ocean Dynamical Regions</a>, 2019, <i>Journal of Earth and Space Science</i> ed. ''Geoscience paper of the future''</p></li>
-					</section>
-				</div>
-				<div class="wrapper style3">
-					<section id="emergent-patterns" class="container special">				
-						<div>
-							<h3>Presenting a benchmark for Sea Surface Height predictability</h3>
-							<p>Sea Surface Height is a critical quantity for vast numbers of people. Living by the coast means that small changes can accumulate, and understanding how the Sea Surface Height varies is cruicial. To check if predictions are skillful, a benchmark is nessesairy to compare against. Developed using linear methods, this suggests that using more complicated methods is merited. Key points include:</p>
-							<ul>
-							<li>Sea Surface Height predictability is reasonable using linear statistical models</li>
-							<li>Predictability is related to planetary waves close to the equator, and more to do with advective signals further polewards</li>
-							<li>Complicated models can likely make progress!</li>
-							</ul>
-							<p>Collaborators: Carl Wunsch, Patrick Heimbach</p>
-							<p><li><b>Sonnewald, M.</b>, Wunsch, C. and Heimbach, P., 2018. <a href="https://journals.ametsoc.org/doi/full/10.1175/JCLI-D-17-0142.1" target="_blank">Linear predictability: A sea surface height case study</a>, 2018, <i>Journal of Climate</i></li></p>
-						</div>
-					</section>
-				</div>
-				<div class="wrapper style3">
-					<section id="emergent-patterns" class="container special">					
-						<h3 id="BV">Barotropic Vorticity dynamics</h3>
-						<!-- <p><a name="BV"></a></p> -->
-
-						<p>Vorticity is a useful tool for understanding ocean dynamics. To assess what term does
-							what and where and how things are dissipated requires a close look at what is going on.
-							Using the closure in the MITgcm/ECCO, we can:</p>
-						<ul>
-						<li>Determine relative contribution magnitudes</li>
-						<li>Assess impact of small-scale terms</li>
-						<li>Determine the impact of frameworks e.g. depth integrated or depth averaged</li>
-						</ul>
-						<p>Collaborators: Yvonne Firing, Joel J.-M. Hirschi A. George Nurser</p>
-					</section>
-				</div>
-
-				<div class="wrapper style1">
-
-						<article id="open-source" class="container special">
-
-						<h2>Open Source software initiatives</h2>
-
-						<p>Adopting Open Source means that oceanography can lean on innovations across a wide range of fields and industry. Open development processes lead to better software in terms of readability, ability to modify and fix bugs as well as for teaching purposes.  </p>
-						<ul>
-						<li>White paper to NASA on Open Code</li>
-						<li>Involvement in the URSSI planning phase</li>
-						<li>Developing tools for ECCO in python</li>
-						<li>Introducing Open Source tools to the NOCS compute systems</li>
-						<li>Organising, funding and hosting Software Carpentry workshops</li>
-						</ul>
+					<article id="main" class="container special">
+						<section class="group-redirect">
+							<p>For more on my research, visit my group page.</p>
+							<a href="https://www.computationalclimate.com" class="group-logo-link">
+								<img src="content/COMPUTATIONALCLIMATEOCEANGROUP.svg" alt="Computational Climate and Ocean Group logo" />
+							</a>
+						</section>
 					</article>
 				</div>
-				</article>
-				<hr />
-			</div>
-
-		</div>
 
 			<!-- Footer -->
 				<div id="footer">
@@ -281,11 +102,9 @@
 										<header>
 											<h3>Contact sonnewald at ucdavis.edu</h3>
 										</header>
-<!--										<p>Urna nisl non quis interdum mus ornare ridiculus egestas ridiculus lobortis vivamus tempor aliquet.</p>-->
 										<ul class="icons">
 											<li><a href="https://github.com/maikejulie" class="icon brands fa-github"><span class="label">Github</span></a></li>
 											<li><a href="https://instagram.com/maikejulie" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-
 										</ul>
 									</section>
 
@@ -300,6 +119,7 @@
 
 						</div>
 					</div>
+				</div>
 
 		</div>
 
